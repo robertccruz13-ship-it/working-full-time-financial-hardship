@@ -110,7 +110,7 @@ This project uses publicly available, de-identified Census data. Findings are re
 
 ## Project Status
 
-The primary data preparation, descriptive analysis, survey-weighted regression, model diagnostics, and sensitivity analysis have been completed. Final interpretation and research reporting are in progress.
+The primary data preparation, descriptive analysis, survey-weighted regression, model diagnostics, and sensitivity analysis have been completed. Final interpretation and research reporting are final.
 
 ## Author
 
